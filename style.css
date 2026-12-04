@@ -1,0 +1,98 @@
+body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+    h1 {
+        text-align:center;
+    }
+    p {
+        text-align:center;
+        font-size:15px;
+    }
+    .container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 300px;
+            height: fit-content;
+        }
+     label {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+    input {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+    button {
+            width: 40%;
+            padding: 10px;
+            background-color: #5cb85c;
+            border: none;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            text-align:center;
+            position: static;
+            display:block;
+            margin:10px auto 0;
+        }
+
+    button:hover {
+            background-color: #56a756;
+        }
+    .login-box {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 300px;
+            height: fit-content;
+    }    
+    .login-btn {
+        background-color: tomato;
+        color: white;
+    }    
+    .login-btn:hover {
+        background-color: rgb(159, 69, 57);
+    }
+    .remember-me {
+        display:flex;
+        align-items:left;
+        color:black;
+        gap:6px;
+        margin:1px 5px;
+        font-size: 4mm;
+    }
+    .remember-me input[type="checkbox"] {
+        cursor:pointer;
+        width:14px;
+        height:14px;
+    }
+    .forgot-link {
+        color:blue;
+        text-decoration: none;
+        font-weight: 300;
+        margin: 2px 120px;
+        font-size: 4mm;
+    }
+    .forgot-link:hover {
+        text-decoration: underline;
+    }
+    .input-group {
+        position: relative;
+        display: flex;
+        align-items: center;
+        margin-bottom: 14px;
+    }
