@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bio page</title>
+  <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: whitesmoke;
+            color: #333;
+            margin: 2px;
+        }
+        h2 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        table {
+            width: 85%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background-color: #ffffff;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        th, td {
+            border: 1px solid #dddddd;
+            padding: 12px 15px;
+            text-align: center;
+        }
+        th {
+            background-color: #2c3e50;
+            color: #ffffff;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+      /*  tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        .lunch {
+            background-color: #ffeaa7;
+            font-weight: bold;
+            color: #2d3436;
+        }
+        .deep-work {
+            background-color: #e3f2fd;
+            font-weight: bold;
+            color: #1565c0;
+        } */
+        button {
+            background-color: rgb(34, 0, 255);
+            width: 10%;
+            padding: 5px;
+            border: none;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            text-align: center;
+            position: sticky;
+            display:block;
+            margin:5px auto 1;
+        }
+        button:hover {
+            background-color: rgb(90, 90, 144);
+        }
+        .navbar {
+             position: sticky;
+             top: 0;
+             z-index: 1000;  
+             display: flex;
+             justify-content: space-between;
+             align-items: center;
+             background-color: indigo;
+             padding: 15px 30px;
+             width:100%;
+            }
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }    
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 1rem;
+            transition: color 0.3s ease;
+        }
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+        a:visited {
+            color: black;
+        }
+        a:hover {
+            color: blue;
+        }
+    </style>
+ </head>
+ <body>
+   <header>
+    <h1 style="text-align:center; color:rgb(85, 0, 255); text-transform: uppercase";><i>Yashwanth</i></h1>
+    <nav class="navbar">
+    <ul class="nav-links">
+       <li><a href="#Home">Home</a></li>
+       <li><a href="#About">About</a></li>
+       <li><a href="#Contact">Contact</a></li>
+    </ul>
+   </nav>
+   </header>
+   <h3 style="color:yellow";>About me</h3>
+   <p>Recent post graduate in computer applications, proficient in Web technologies like HTML,CSS,Javascript and knowledge in Python.Ability to learn new technologies and work in teams by providing valuable support.</p> 
+   <main>
+   <h3 style="color:aqua";>Technical Skills:</h3>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>Javascript</li>
+      <li>Python</li>
+      <li>MySQL</li>
+    </ul>
+    <section>
+        <h3 style="color:brown";>About HTML</h3>
+        <p>HTML is used to structure the content of web pages.</p>
+        <h3 style="color:rgb(20, 20, 214)";>About CSS</h3>
+        <p>CSS is used to style and design the web pages.</p>
+        <h3 style="color:red";>About Javascript</h3>
+        <p>Javascript is used to verify and validate the web pages.</p>
+    </section>
+    </main>
+    <h3 style="color:rgb(0, 128, 58)";>Web Links</h3>
+    <a href="https://www.google.com">Google</a> <br>
+    <a href="https://www.youtube.com">Youtube</a>
+
+    <table>
+      <h1 style="color:cornflowerblue">Time table</h1>
+        <thead>
+            <tr>
+                <th>Time Slot</th>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>09:00 - 09:30</strong></td>
+                <td>Emails &amp; Slack</td>
+                <td>Emails &amp; Slack</td>
+                <td>Emails &amp; Slack</td>
+                <td>Emails &amp; Slack</td>
+                <td>Emails &amp; Slack</td>
+            </tr>
+            <tr>
+                <td><strong>09:30 - 10:00</strong></td>
+                <td>Daily Stand-up</td>
+                <td>Daily Stand-up</td>
+                <td>Daily Stand-up</td>
+                <td>Daily Stand-up</td>
+                <td>Daily Stand-up</td>
+            </tr>
+            <tr>
+                <td><strong>10:00 - 12:30</strong></td>
+                <td class="deep-work">Deep Coding</td>
+                <td class="deep-work">Deep Coding</td>
+                <td class="deep-work">Deep Coding</td>
+                <td class="deep-work">Deep Coding</td>
+                <td class="deep-work">Bug Fixes &amp; Refactoring</td>
+            </tr>
+            <tr>
+                <td><strong>12:30 - 01:30</strong></td>
+                <td colspan="5" class="lunch">Lunch Break</td>
+            </tr>
+            <tr>
+                <td><strong>01:30 - 03:00</strong></td>
+                <td>Code Reviews (PRs)</td>
+                <td>Architecture Sync</td>
+                <td>Code Reviews (PRs)</td>
+                <td>1-on-1 Meetings</td>
+                <td>Sprint Demo</td>
+            </tr>
+            <tr>
+                <td><strong>03:00 - 05:00</strong></td>
+                <td class="deep-work">Features Development</td>
+                <td class="deep-work">Features Development</td>
+                <td>Testing &amp; QA</td>
+                <td class="deep-work">Features Development</td>
+                <td>Sprint Retrospective</td>
+            </tr>
+            <tr>
+                <td><strong>05:00 - 05:30</strong></td>
+                <td>Documentation &amp; Wrap-up</td>
+                <td>Documentation &amp; Wrap-up</td>
+                <td>Documentation &amp; Wrap-up</td>
+                <td>Documentation &amp; Wrap-up</td>
+                <td>Weekly Wrap-up</td>
+            </tr>
+        </tbody>
+    </table>
+    <img src="C:\Users\user\Downloads\html logo.jpg" alt="image" style= "height: 20%; width: 30%; border-radius: 5px;"> 
+    <img src="C:\Users\user\Downloads\css logo.png" alt="image" style= "height: 20%; width: 30%; border-radius: 5px;"> 
+    <img src="C:\Users\user\Downloads\javascript logo.jpg" alt="image" style= "height: 20%; width: 30%; border-radius: 5px;"> 
+    <h3 style="color:chartreuse";>Contact Me</h3>
+        <address>
+                <p><b>Name:</b> Yashwanth</p>
+                <p><b>Email:</b> <a href="mailto:yashwanth@example.com">yashwanth@example.com</a></p>
+                <p><b>Phone:</b> <a href="tel:+919876543210">+91 98765 43210</a></p>
+                <p><b>Location:</b> Bengaluru, India</p>
+        </address>
+        <section>
+            <form action="#" method="post">
+                <label for="name"><b>Name:</b></label>
+                <input type="text" name="name" required> <br><br>
+                <label for="email"><b>Email:</b></label>
+                <input type="email" name="email" required> <br><br>
+                <label for="reason"><b>Reason for contact:</b></label>
+                <select>
+                    <option>General Inquiry</option>
+                    <option>Project Collaboration</option>
+                    <option>Feedback</option>
+                </select> <br><br>
+                <label for="message"><b>Message:</b></label>
+                <textarea id="message" name="message" rows="4" cols="30" required></textarea> <br><br>
+                <button>Submit</button>
+            </form>
+        </section>        
+
+    <footer>
+        <p style="text-align:center; background-color: chartreuse;">&copy;2026 All Rights Reserved</p>
+    </footer>
+ </body> 
+</html>

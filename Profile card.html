@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Profile card</title>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width", initial-scale="1.0"/> 
+        <style>
+            * {
+                 box-sizing: border-box;
+                 margin: 0;
+                 padding: 0;
+                 font-family: Arial, Helvetica, sans-serif;
+              }
+
+              body {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    min-height: 100vh;
+                    background-color: #f3f4f6;
+                }
+             
+                .card {
+                    background-color: #ffffff;
+                    width: 320px;
+                    padding: 32px 24px;
+                    border-radius: 16px;
+                    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+                    text-align: center;
+                }
+
+                .actions {
+                    display: flex;
+                    gap: 10px;
+                    padding: 10px 20px;
+                    position: static;
+                    margin: 10px 20px;
+                    justify-content: space-between;
+                }
+                .primary {
+                    background-color:aqua;
+                    border-radius: 8px;
+                    font-size: 1rem;
+                    font-weight: 100;
+                    width: 70%;
+                    color: black;
+                    text-align: center;
+                    cursor: pointer;
+                    margin-left: 10px auto 1;
+                }
+                .primary:hover {
+                    background-color: gold;
+                }
+                .secondary {
+                    background-color: transparent;
+                    border-radius: 8px;
+                    font-size: 1rem;
+                    font-weight: 100;
+                    width: 70%;
+                    color: black;
+                    text-align: center;
+                    cursor: pointer;
+                    margin-right:20px auto 1;
+                }
+                .secondary:hover {
+                    background-color: chartreuse;
+                }
+                .content {
+                    margin:5px 10px;
+                    text-align: justify;
+                }
+        </style>
+    </head>
+    <body>
+        <div class="card">
+            <img src="#" alt="Profile Image">
+            <h1>Yashwanth</h1>
+            <p>Frontend Developer</p> <br>
+            <p class="content">I am a Frontend developer with hands-on project experience in HTML, CSS, JavaScript.Eager to turn clean UI designs into interactive, mobile-friendly web sites or apps.</p>
+        
+           <div class="actions">
+              <button class="primary">Follow</button> 
+              <button class="secondary">Message</button>
+           </div>
+        </div>
+    </body>
+</html>
